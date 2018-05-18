@@ -41,4 +41,4 @@ What could be improved (and how):
 - We started with a lot of freedom: we should orient more the discussions
 - The workshop was too short
 - Workshop was supposed to be oriented but the participants were very diversified
-- Not all voices were equally heard
+- Not all voices were equally heard : think about how to encourage participation even more 
