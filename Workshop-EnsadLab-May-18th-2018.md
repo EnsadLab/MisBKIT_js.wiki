@@ -25,15 +25,20 @@ external feedback + internal states produce emergence of intentionality through 
 
 # Post mortem of workshop
 
-Questions:
+Discussion:
 - Behavior object vs behavior of material
 - Through the structure of material we design behaviors
 - How to get away from motorization (eg. chemistry)? ie. motorization through material itself
 - Behavior is a material
-- Micro and macro have similarities
+- Micro and macro have similarities: Material is not necessarily different from objects
 
 What worked well:
-- 
+- Open-forum: launched the process -- better than just starting with objects
+- Back and forth between action and discussion / theory vs practice
+- Good participation
 
 What could be improved (and how):
-- 
+- We started with a lot of freedom: we should orient more the discussions
+- The workshop was too short
+- Workshop was supposed to be oriented but the participants were very diversified
+- Not all voices were equally heard
