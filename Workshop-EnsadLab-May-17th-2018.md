@@ -2,23 +2,9 @@ Welcome to the MisBKIT_js wiki!
 ***
 Workshop EnsadLab May 17th 2018
 
-NOTES DE JEANNE ET SOFIAN
-
-Notre constat : **comportement = mouvement autonome imparfait/random**
-
-Mouvement:
-* espace: 
-  * amplitude
-  * trajectoire/morphologie du mouvement: morphologie du mouvement liee a morphologie de l objet
-* temps: Différentes échelles temporelles du mouvement influencent le comportement… : un même mouvement plus lent ou plus rapide sera perçu différemment…. 
-
-
-**Implications materielles:**
-- batterie + carte + moteur dans le même bloc : donne une meilleure indication d’un comportement autonome
-
-**Implications logicielles:**
-
 IDEAS FROM MAY 17th WORKSHOP
+
+Participants: (TODO)
 
 What can we do?
 * Quickly make objects and behaviors intuitively
@@ -52,3 +38,20 @@ What do we want to do?
 How could we do otherwise?
 * Embodied interaction rather than mouse or MIDI interface
 * You could smooth the movements of the motor using gears
+
+NOTES DE JEANNE ET SOFIAN
+
+Notre constat : **comportement = mouvement autonome imparfait/random**
+
+Mouvement:
+* espace: 
+  * amplitude
+  * trajectoire/morphologie du mouvement: morphologie du mouvement liee a morphologie de l objet
+* temps: Différentes échelles temporelles du mouvement influencent le comportement… : un même mouvement plus lent ou plus rapide sera perçu différemment…. 
+
+
+**Implications materielles:**
+- batterie + carte + moteur dans le même bloc : donne une meilleure indication d’un comportement autonome
+
+**Implications logicielles:**
+
