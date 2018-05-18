@@ -11,3 +11,14 @@
 * How to preserve/use accidents? (note: this is hard, possibly impossible in some cases)
 * How to pass from performance to autonomy? eg. how to get an object to reproduce a behavior that was generated through performative gesture into an autonomous performance (hint: machine learning)
 * How to create behaviors starting from the goals of the system? (goal-driven / purposeful systems)
+
+# About behaviors
+
+Behavior as produced by living things vs animated objects:
+- external feedback: regulation of sensitivity through multiple inputs
+- internal states: 
+  - sensors as feedback source on object's transformation
+  - internal rythms
+- drives: regulations of behavior with respect to goals
+
+external feedback + internal states produce emergence of intentionality through (1) autonomy as protection from external influences (2) auto-generated behavior
