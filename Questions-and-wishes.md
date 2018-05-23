@@ -1,12 +1,14 @@
 
 **Control angle of motor directly in a continuous way #20**  
-Currently in "joint" mode we are limited to +-150 degrees. I would like to be able to continue turning.
-
+Currently in "joint" mode we are limited to +-150 degrees. I would like to be able to continue turning.  
+> this is a limitation of Dynamixel AX motors ( And common servo-motors ).
+> Note that other Dynamixel motors, such as MX models, have a multi-turn mode. 
 ***
 
 **Be able to change sensor under certain conditions #19**  
-When you arrive at a certain point be able to change sensor.
-
+When you arrive at a certain point be able to change sensor.  
+> I understand, but not so obvious when thinking about transition glitches and GUI.
+  
 ***
 
 **Control the same motor with two different sensors #18**  
@@ -46,8 +48,8 @@ In particular integrate instructions for OSC.
 
 **Add smoothing of sensor values #11**  
 Some sensors are very noisy: adding a simple smoothing feature (eg. using an exponential moving average) would be very useful. It could just be a checkbox "smooth".
-* Yes , we intend to implement filters.
-* IMHO even a simple needs a parameter: default smoothing may often be "too much" or "not enough"
+> Yes , we intend to implement filters.  
+> IMHO even a simple needs a parameter: default smoothing may often be "too much" or "not enough"
 
 ***
 
@@ -56,10 +58,10 @@ Animations as a sequence of values taken by a motor could be made more general.
 This would allow for example to do things such as:  
 * generate animations (eg. sine waves, triangle waves, etc., noise, etc)
 * trace / edit animations
-* record animations (we have this already!)
-* combine animations (take two animations and concatenate them)
-* add animations (eg. generate a new wave by adding two waves)
-* Then other operations can be applied to all animations.
+* record animations (we have this already!)`
+* combine animations (take two animations and concatenate them)`
+* add animations (eg. generate a new wave by adding two waves)`
+* Then other operations can be applied to all animations.`
 
 ***
 
@@ -113,4 +115,3 @@ min                         max
  900                       2000
 ->|-o--------------------|<----      
 (Here the >| and |< represent sliders that determine min and max values and can be moved freely).
-
