@@ -13,7 +13,7 @@ When you arrive at a certain point be able to change sensor.
 
 **Control the same motor with two different sensors #18**  
 We need to figure out how to do this in the interface.  
-> And figure out what happen when these sensors vary simultaneously.  
+> And figure out what happens when these sensors vary simultaneously ...
 > It is already possible with MIDI,OSC,... when only one of these is changing at a given time. 
 > Related subjects:  "filter" and "multi-input". 
 ***
