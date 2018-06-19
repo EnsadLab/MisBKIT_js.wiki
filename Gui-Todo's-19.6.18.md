@@ -4,6 +4,7 @@ Topics to be implemented or for now just for discussion
 * beeing able to save/load project
 * tooltips
 * scripts ? (Pour avoir un peu travaillé sur la CM9 directement ces dernières semaines, je trouverai cela méga utile d'intégrer la possibilité de scripter dans MisBKit -> à discuter)
+* clarifying what we want in the OSC panel. To do with Didier.
 
 ### Sensors
 * auto-calibration of the min and max values of the sensor
@@ -25,3 +26,4 @@ Topics to be implemented or for now just for discussion
 ### Animations
 * manipulate amplitude/frequencies...
 * be able to control the speed of animations
+* display visual representation of animations
