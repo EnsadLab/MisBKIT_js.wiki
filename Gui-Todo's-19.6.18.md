@@ -12,6 +12,7 @@ Topics to be implemented or for now just for discussion
 * adding filters
 * random, sinus generators
 * multi-inputs 
+* operators: +,* between multi-inputs
 * change name -> processes? Something which would rather give the impression of a "laboratoire à comportements"
 
 ### Motors
