@@ -6,6 +6,7 @@ Topics to be implemented or for now just for discussion
 * scripts ? (Pour avoir un peu travaillé sur la CM9 directement ces dernières semaines, je trouverai cela méga utile d'intégrer la possibilité de scripter dans MisBKit -> à discuter)
 * clarifying what we want in the OSC panel. To do with Didier.
 * cleaning.. sans passer une semaine à cleaner, ça vaudrait peut-être la peine de passer qqes heures à cleaner.
+* generalisation of all modules
 
 ### Sensors
 * auto-calibration of the min and max values of the sensor
