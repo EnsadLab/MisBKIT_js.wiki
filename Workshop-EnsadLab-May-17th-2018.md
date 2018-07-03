@@ -4,7 +4,7 @@ Workshop EnsadLab May 17th 2018
 
 IDEAS FROM MAY 17th WORKSHOP
 
-Participants: 
+**Participants:** 
 Filipe Pais, Lorenzo Guiducci, Sofian Audry, Alexandre Pitti, Samuel Bianchini, Olivain Porry, Raphaelle Kerbrat, Emanuele Quinz, Aurelie Hoegy, Didier Bouchon, Cécile Bucher, Florent Levillain, Annie Leuridan, Jeanne Bloch , Celia Boutilier, Antoine desjardins, Armand Behar, Julie Sauret, Manuelle Freire, Alain Berrier.
 
 What can we do?
