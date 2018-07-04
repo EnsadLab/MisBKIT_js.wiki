@@ -3,6 +3,7 @@
 * tooltips => organise a 2-3 hours session with Filipe after the new version is implemented.
 * change "add *** " to "new *** " => Same logic everywhere with "new" and "load". For now, wait for the motors for when we'll have more specs.
 * Osc panel: grey area with a more advanced part where we can add new connections (IP, input port, output port)
+* right click: design will be changed and generally more present
 * cleaning.. html, misGui, motors, animations
 * fusion Osc and mobilizing? -> to think about..
 
