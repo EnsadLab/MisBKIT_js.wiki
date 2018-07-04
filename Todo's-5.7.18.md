@@ -17,10 +17,10 @@
 ### Motors
 * switch between different velocities min/max: will change the min and max values when we are in wheel mode and will change the velocity to use to reach a position when we are in joint mode.
 * to think about: how to integrate other type of motors: basic servo-motors, step motors and etc...
-* zero state => add button? (je me rappelle plus...):
+* zero state => add button? :
    - wheel mode : button "zero"
    - joint mode : button "zero" + a way to define this "position zero" (a number or a button current position) 
-* temperature (-> check alerts -> bug?) me rappelle plus..
+* temperature (-> check alerts -> bug?) 
    - alerts were displayed continuously, will be fixed easily.
 
 ### Animations
