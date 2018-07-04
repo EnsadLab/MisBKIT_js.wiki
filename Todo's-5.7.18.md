@@ -4,6 +4,7 @@
 * change "add *** " to "new *** "
 * Osc panel: grey area with a more advanced part where we can add new connections (IP, input port, output port)
 * cleaning.. html, misGui, motors, animations
+* fusion Osc and mobilizing? -> to think about..
 
 ### Sensors
 * auto-calibration of the min and max values of the sensor
