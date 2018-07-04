@@ -1,7 +1,7 @@
 ### General
 * beeing able to save/load project => Add this to the menu bar
 * tooltips => organise a 2-3 hours session with Filipe after the new version is implemented.
-* change "add *** " to "new *** "
+* change "add *** " to "new *** " => Same logic everywhere with "new" and "load". For now, wait for the motors for when we'll have more specs.
 * Osc panel: grey area with a more advanced part where we can add new connections (IP, input port, output port)
 * cleaning.. html, misGui, motors, animations
 * fusion Osc and mobilizing? -> to think about..
