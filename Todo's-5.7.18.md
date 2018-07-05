@@ -3,6 +3,7 @@
 * tooltips => organise a 2-3 hours session with Filipe after the new version is implemented.
 * change "add *** " to "new *** " => Same logic everywhere with "new" and "load". For now, wait for the motors for when we'll have more specs.
 * Osc panel: grey area with a more advanced part where we can add new connections (IP, input port, output port)
+* CM9 button -> add the possibility to switch to arduino?
 * right click: design will be changed and generally more present
 * cleaning.. html, misGui, motors, animations
 * fusion Osc and mobilizing? -> to think about..
@@ -42,8 +43,6 @@ Ca rejoint peut-être la suggestion 1. A part que le dropdown se choisirait tout
  2. -> opens a pop-up where type of animation can be choosen: random, sinus, trigger, record
  3. -> opens an animation box in the panel -> different according to animation type.
 => see sketch
-
-***
 
 
 ### Scripts
