@@ -1,4 +1,4 @@
-### Commandes de bases
+## Commandes de bases
 
 Pour avoir un aperçu de l'étât du répertoire. Liste la branche sur laquelle on est, les fichiers non "addés", non "commités" et etc..:
 > git status
@@ -26,7 +26,7 @@ OU lorsqu'on est sur une branch
 
 > git push origin branch_name (ex: git push origin develop-alex)
 
-### branches
+## branches
 
 Pour créer une nouvelle "branch":
 > git branch -d branch_name
