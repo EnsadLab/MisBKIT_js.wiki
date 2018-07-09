@@ -9,14 +9,12 @@ Pour rajouter un fichier qui n'est pas encore "tracké":
 Pour adder tous les fichiers modifiés et les commités:
 > git add -a -m "mon commentaire"
 
-
 Pour mettre à jour notre répertoire avec le répertoire remote :
 > git pull
 
 OU lorsqu'on est sur une branch
 
 > git pull origin branch_name (ex: git pull origin develop-alex)
-
 
 Pour "pusher" nos modifications sur le répertoire remote:
 > git push
