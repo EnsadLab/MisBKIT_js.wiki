@@ -11,12 +11,16 @@ Pour adder tous les fichiers modifiés et les commités:
 
 Pour mettre à jour notre répertoire avec le répertoire remote :
 > git pull
+
 OU lorsqu'on est sur une branch
+
 > git pull origin branch_name (ex: git pull origin develop-alex)
 
 Pour "pusher" nos modifications sur le répertoire remote:
 > git push
+
 OU lorsqu'on est sur une branch
+
 > git push origin branch_name (ex: git push origin develop-alex)
 
 ### branches
