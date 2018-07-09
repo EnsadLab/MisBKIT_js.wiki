@@ -1,5 +1,28 @@
+### Commandes de bases
+
 Pour avoir un aperçu de l'étât du répertoire. Liste la branche sur laquelle on est, les fichiers non "addés", non "commités" et etc..:
 > git status
 
-Pour rajouter un fichier qui n'est pas encore "trackés":
+Pour rajouter un fichier qui n'est pas encore "tracké":
 > git add filename
+
+Pour adder tous les fichiers modifiés et les commités:
+> git add -a -m "mon commentaire"
+
+Pour mettre à jour notre répertoire avec le répertoire remote :
+> git pull
+OU lorsqu'on est sur une branch
+> git pull origin branch_name (ex: git pull origin develop-alex)
+
+Pour "pusher" nos modifications sur le répertoire remote:
+> git push
+OU lorsqu'on est sur une branch
+> git push origin branch_name (ex: git push origin develop-alex)
+
+### branches
+
+Pour créer une nouvelle "branch":
+> git branch -d branch_name
+
+Pour "pusher" notre nouvelle "branch":
+> git push origin branch_name
