@@ -36,7 +36,7 @@ Pour "pusher" notre nouvelle "branch":
 
 ## cleaning
 
-Si par mégarde on installe en local de nouveaux modules, la commande git clean peut être super pratique.
+Si par mégarde on se retrouve avec pas mal de fichiers non trackés que l'on aimerait supprimer, la commande git clean peut être super pratique.
 Liste les fichiers non trackés:
 > git clean -n
 
