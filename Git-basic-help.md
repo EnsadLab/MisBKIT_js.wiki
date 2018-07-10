@@ -10,7 +10,7 @@ Pour rajouter un fichier qui n'est pas encore "tracké":
 > git add filename
 
 Pour adder tous les fichiers modifiés et les commités:
-> git add -a -m "mon commentaire"
+> git commit -a -m "mon commentaire"
 
 Pour mettre à jour notre répertoire avec le répertoire remote :
 > git pull
