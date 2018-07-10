@@ -33,3 +33,13 @@ Pour créer une nouvelle "branch":
 
 Pour "pusher" notre nouvelle "branch":
 > git push origin branch_name
+
+## cleaning
+
+Si par mégarde on installe en local de nouveaux modules, la commande git clean peut être super pratique.
+Liste les fichiers non trackés:
+> git clean -n
+
+Pour supprimer tous les fichiers et répertoires non trackés:
+> git clean -fd 
+
