@@ -44,3 +44,10 @@ Liste les fichiers non trackés:
 Pour supprimer tous les fichiers et répertoires non trackés:
 > git clean -fd 
 
+## working with branches
+
+Merge your branch with another one:
+-> git checkout your_branch_name (git checkout develop-cecile)
+Be sure that your branch is clean.. or stash the stuff you don't want to commit
+-> git merge external_branch_name (git merge develop-alex)
+
