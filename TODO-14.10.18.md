@@ -1,4 +1,4 @@
-GUI
+###GUI
 * missing asset : sensor-min-icon.png & sensor-max-icon.png
 * CM9 pannel is hidden by Motors'menu. ( I added a dummy 'plug' to push CM9 down' )
 * Script needs a name input for filename. ( or a button [save as] )
@@ -6,7 +6,7 @@ GUI
 * Motor Reset: a way to set the current position as 'reset position'
 * Motor : a way to set the speed of joint-mode
 
-CODE
+###CODE
 * MotorMapping is broken ?.
   ( IMHO: should be simplified (use dxl.settings ) and moved into MidiManager )
 * SettingManager : folders are created and ready only at first launch.(not a real issue)
