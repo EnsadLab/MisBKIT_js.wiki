@@ -4,7 +4,6 @@
 * Script needs a name input for filename. ( or a button [save as] )
 * Generic functions to manage 'context menus' ( edit / remove )
 * Motor Reset: a way to set the current position as 'reset position'
-* Motor : a way to set the speed of joint-mode
 
 ### CODE
 * MotorMapping is broken ?.
