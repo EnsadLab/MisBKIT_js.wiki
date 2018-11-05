@@ -47,7 +47,15 @@ Pour supprimer tous les fichiers et répertoires non trackés:
 ## working with branches
 
 Merge your branch with another one:
--> git checkout your_branch_name (git checkout develop-cecile)
-Be sure that your branch is clean.. or stash the stuff you don't want to commit
--> git merge external_branch_name (git merge develop-alex)
+-> add, commit, pull, push on your branch (git pull origin develop, git push origin develop "for example")
+
+-> git checkout develop-cec (go to the other branch you want to merge)
+
+-> git pull origin develop-cec (fetch the changes that have been done in that branch)
+
+-> go back to your branch: git checkout develop
+
+-> merge with the other branch: git merge develop-cec
+
+-> don't forget to push again the changes: add,commit, pull, push on your branch (git pull origin develop, git push origin develop "for example")
 
