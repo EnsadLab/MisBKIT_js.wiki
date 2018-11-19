@@ -93,8 +93,17 @@ dmx.close()
 ``` 
 ---
 ### OSC
-* send OSC messages (see example scripts/osc.js) => move to another page 
+* To have the full details of the osc messages, go to [LINK]
+---
+* send OSC messages (see example scripts/osc.js) 
 ``` javascript
 osc.send(addr,args);
+``` 
+---
+* receive OSC messages (see example scripts/osc.js) 
+``` javascript
+this.onOSC = function(addr,args){  
+  this.log("OSC:",addr,args ) 
+}
 ``` 
 ---
