@@ -1,10 +1,12 @@
 ## Commandes de bases
 
 Pour avoir un aperçu de l'étât du répertoire. Liste la branche sur laquelle on est, les fichiers non "addés", non "commités" et etc..:
-> git status  
-``` console.log("coucou"){  
-> console.log("s");  
-> };```
+> git status
+
+``` 
+function("coucou"){  
+   console.log("s");  
+};```
 
 Pour switcher sur une "branch":
 > git checkout branch_name (ex: git checkout develop-alex)
