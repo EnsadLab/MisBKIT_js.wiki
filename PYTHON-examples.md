@@ -1,0 +1,12 @@
+Python scripts can be easily integrated in the MisBKIT environment.
+Load them directly in the MisBKIT GUI through the Python Connexion that is visible on the left of the Gui.
+
+You can find some examples in the `Python` directory of your `MisBKIT` folder.
+
+In your python script, in order to execute code in the MisBKIT environment, just print out on the console the desired functions that you want to call.
+
+Some examples:
+* move the motor with index 0 to the position -90
+``` javascript
+print("dxl.angle 0 -90")
+``` 
