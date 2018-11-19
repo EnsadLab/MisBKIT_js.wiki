@@ -22,11 +22,11 @@ dxl.angle( motorIndex, value)
 // value: the desired angle
 ``` 
 ---
-*
+* set the **angle/speed** depending on the **mode**
 ``` javascript
 dxl.onNormControl( motorIndex, value)
 // motorIndex: 0-5
-// value: the desired normalised(0.0-1.0) angle or speed (depending on the selected mode)
+// value: the normalised(0.0-1.0) angle or speed 
 ``` 
 ---
 ### MIDI
