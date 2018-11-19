@@ -29,6 +29,24 @@ dxl.onNormControl( motorIndex, value)
 // value: the normalised(0.0-1.0) angle or speed 
 ``` 
 ---
+### SENSOR (check with Didier....)
+* get the value of a sensor
+``` javascript
+var value = sensor.getValue(sensor_name)
+this.log("sensor value:",value)
+``` 
+---
+* set the value of a sensor
+``` javascript
+sensor.setValue(sensor_name, value)
+``` 
+---
+* get/set the value of a sensor
+``` javascript
+sensor.value(sensor_name, value) // to set a value
+var value = sensor.value(sensor_name) // to get the value
+``` 
+---
 ### MIDI
 * listen to **midi** events (see example scripts/midi.js)
 ``` javascript
