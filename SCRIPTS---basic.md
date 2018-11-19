@@ -22,11 +22,15 @@ this.loop = function( t ){
 ```
 There are three methods that will be used throughout the code that we briefly introduce here:
 ```
-timeout (1000)   : starts a timer that will last for 1000 milliseond - 1second.
+timeout (1000)  // starts a timer that will last for 1000 milliseond - 1second.
 ```
 ```
-next("functionName", 1000) : starts the function "functionName" in 1000ms - 1s
+next("functionName", 1000)  // starts the function "functionName" in 1000ms - 1s
 ```
 ```
-goto("functionName", 1000) : takes effect immediately and last for 1000ms
+goto("functionName", 1000)  // takes effect immediately and last for 1000ms
 ```
+
+Since it is very handy in programming that you can execute some steps that will only be executed once before entering a loop of actions, there are multiple ways of doing this:
+
+* Using `this.first` and `this.last` (scripts/random_simple.js)
