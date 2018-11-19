@@ -7,7 +7,7 @@ dxl.mode(motorIndex,mode);
 // mode: It can be either "joint" or "wheel"
 ``` 
 ---
-* set the **velocity** of a motor (be aware that the wheel mode has to be activated first):
+* set the **velocity** of a _motor_ (be aware that the wheel mode has to be activated first):
 
 ``` javascript
 dxl.speed (motorIndex, value)
