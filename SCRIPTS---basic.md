@@ -50,4 +50,26 @@ this.loop = function(t){
 
 }
 ```
+* Using _init and _end (see example scripts/init_end.js)
+
+Say you have a function called task1(), if you add the strings _init and _end at the end of the function's name, like task1_init() and task1_end(), then:
+
+task1_init() will be called once before calling task1(), and task1_end() will be called once when the timeout is over.
+
+```
+this.task1_init = function(){
+  timeout(5000) // "task1" duration : 5 seconds
+}
+
+this.task1 = function( t ){
+	// do something...
+}
+
+/* called once at timeout */
+this.task1_end = function( t ){
+	// do something...
+	// for example, call the next task:
+	next("task2")
+}
+```
 
