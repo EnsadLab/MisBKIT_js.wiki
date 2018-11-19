@@ -3,6 +3,7 @@ Load them directly in the MisBKIT GUI through the Python Connexion that is visib
 
 You can find some examples in the `Python` directory of your `MisBKIT` folder.
 
+---
 In your python script, in order to execute code in the MisBKIT environment, just print out on the console the desired functions that you want to call.
 
 Some examples:
@@ -10,3 +11,4 @@ Some examples:
 ``` javascript
 print("dxl.angle 0 -90")
 ``` 
+---
