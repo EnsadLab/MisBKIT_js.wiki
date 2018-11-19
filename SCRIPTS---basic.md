@@ -9,32 +9,32 @@ You can directly:
 There are multiple ways to create a sequence of actions.
 the most easy way to is to use the setup() and loop() method (see example minimal.js):
 
-```
+``` javascript
 // called once when started 
-this.setup = function(){
+this.setup = function() {
     // do something...
 }
 
 // called roughly every 50ms 
-this.loop = function( t ){
+this.loop = function( t ) {
     this.log( " duration:",t) //in milliseconds
 }
 ```
 There are three methods that will be used throughout the code that we briefly introduce here:
-```
+``` javascript
 timeout (1000)  // starts a timer that will last for 1000 milliseond - 1second.
 ```
-```
+``` javascript
 next("functionName", 1000)  // starts the function "functionName" in 1000ms - 1s
 ```
-```
+``` javascript
 goto("functionName", 1000)  // takes effect immediately and last for 1000ms
 ```
 
 Since it is very handy in programming that you can execute some steps that will only be executed once before entering a loop of actions, there are multiple ways of doing this:
 
 * Using `this.first` and `this.last` (see example scripts/random_simple.js)
-```
+``` javascript
 this.loop = function(t){
   
   if(this.first) {         // true when entering 'task function'
@@ -56,7 +56,7 @@ Say you have a function called `task1()`, if you add the strings `_init` and `_e
 
 `task1_init()` will be called once before calling `task1()`, and `task1_end()` will be called once when the timeout is over.
 
-```
+``` javascript
 this.task1_init = function(){
   timeout(5000) // "task1" duration : 5 seconds
 }
