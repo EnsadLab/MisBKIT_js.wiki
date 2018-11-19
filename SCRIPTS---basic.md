@@ -50,11 +50,11 @@ this.loop = function(t){
 
 }
 ```
-* Using _init and _end (see example scripts/init_end.js)
+* Using `_init` and `_end` (see example scripts/init_end.js)
 
-Say you have a function called task1(), if you add the strings _init and _end at the end of the function's name, like task1_init() and task1_end(), then:
+Say you have a function called `task1()`, if you add the strings `_init` and `_end` at the end of the function's name, like `task1_init()` and `task1_end()`, then:
 
-task1_init() will be called once before calling task1(), and task1_end() will be called once when the timeout is over.
+`task1_init()` will be called once before calling `task1()`, and `task1_end()` will be called once when the timeout is over.
 
 ```
 this.task1_init = function(){
@@ -72,4 +72,6 @@ this.task1_end = function( t ){
 	next("task2")
 }
 ```
+* more complex examples using the next() function (random_pause.js, chaining.js)
+* example using goto() and next() (sequence.js)
 
