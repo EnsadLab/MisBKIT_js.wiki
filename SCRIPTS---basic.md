@@ -6,6 +6,7 @@ You can directly:
 * get the datas from sensors
 * use every javascript syntax that you need (to your own risks...)
 
+There are multiple ways to create a sequence of actions.
 the most easy way to is to use the setup() and loop() method (see example minimal.js):
 
 ```
@@ -18,4 +19,14 @@ this.setup = function(){
 this.loop = function( t ){
     this.log( " duration:",t) //in milliseconds
 }
+```
+There are three methods that will be used throughout the code that we briefly introduce here:
+```
+timeout (1000)   : starts a timer that will last for 1000 milliseond - 1second.
+```
+```
+next("functionName", 1000) : starts the function "functionName" in 1000ms - 1s
+```
+```
+goto("functionName", 1000) : takes effect immediately and last for 1000ms
 ```
