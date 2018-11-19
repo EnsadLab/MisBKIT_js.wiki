@@ -37,15 +37,16 @@ Since it is very handy in programming that you can execute some steps that will 
 ```
 this.loop = function(t){
   
-  if(this.first)        // true when entering 'task function'
-  	  timeout (1000)    // sets the timeout in milliseconds (1000 ms = 1s)
-	  // do something at start
+  if(this.first) {         // true when entering 'task function'
+  	  timeout (1000)   // sets the timeout in milliseconds (1000 ms = 1s)
+	  // do something at start...
+  }
   
-  // MAIN LOOP: do something for every frame
+  // MAIN LOOP: do something for every frame...
   
-  if(this.last)     // true when timeout is reached
-      // do something at end
-    
+  if(this.last) {          // true when timeout is reached
+      // do something at end...
+  }
 }
 ```
 
