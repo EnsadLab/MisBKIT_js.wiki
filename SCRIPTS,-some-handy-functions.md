@@ -22,7 +22,7 @@ dxl.angle( motorIndex, value)
 // value: the desired angle
 ``` 
 ---
-* set the **angle/speed** depending on the **mode**
+* set the **angle/speed** of the **motor** depending on the **mode**
 ``` javascript
 dxl.onNormControl( motorIndex, value)
 // motorIndex: 0-5
