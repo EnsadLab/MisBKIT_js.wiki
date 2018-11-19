@@ -11,6 +11,7 @@ the most easy way to is to use the setup() and loop() method (see example minima
 ```
 // called once when started 
 this.setup = function(){
+    // do something...
 }
 
 // called roughly every 50ms 
