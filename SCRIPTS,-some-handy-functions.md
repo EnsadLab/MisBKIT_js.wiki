@@ -2,31 +2,31 @@
 * change the **mode** of a **motor**:
 
 ``` javascript
-dxl.mode(motorIndex,mode);
 // motorIndex: 0-5
 // mode: It can be either "joint" or "wheel"
+dxl.mode(motorIndex,mode);
 ``` 
 ---
 * set the **velocity** of a **motor** (be aware that the wheel mode has to be activated first):
 
 ``` javascript
-dxl.speed (motorIndex, value)
 // motorIndex: 0-5
 // value: the desired velocity
+dxl.speed (motorIndex, value)
 ``` 
 ---
 * set the **angle** of a **motor** (be aware that the joint mode has to be activated first):
 ``` javascript
-dxl.angle( motorIndex, value)
 // motorIndex: 0-5
 // value: the desired angle
+dxl.angle( motorIndex, value)
 ``` 
 ---
 * set the **angle/speed** of the **motor** depending on the **mode**
 ``` javascript
-dxl.onNormControl( motorIndex, value)
 // motorIndex: 0-5
 // value: the normalised(0.0-1.0) angle or speed 
+dxl.onNormControl( motorIndex, value)
 ``` 
 ---
 ### SENSOR (check with Didier....)
@@ -97,9 +97,9 @@ dmx.close()
 ---
 * send OSC messages (see example scripts/osc.js) 
 ``` javascript
-osc.send(addr,args);
 // addr: the OSC address
 // args: an array containing the OSC parameters
+osc.send(addr,args);
 ``` 
 ---
 * receive OSC messages (see example scripts/osc.js) 
