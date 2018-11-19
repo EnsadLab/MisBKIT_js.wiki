@@ -1,3 +1,4 @@
+---
 change the mode of a motor:
 
 ``` javascript
@@ -13,9 +14,11 @@ dxl.speed (motorIndex, value)
 // motorIndex: 0-5
 // value: the desired velocity
 ``` 
+---
 set the angle of a motor(be aware that the joint mode has to be activated first):
 ``` javascript
 dxl.angle( motorIndex, value)
-motorIndex: 0-5
-value: the desired angle
+// motorIndex: 0-5
+// value: the desired angle
 ``` 
+---
