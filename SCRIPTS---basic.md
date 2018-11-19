@@ -34,16 +34,18 @@ goto("functionName", 1000)  // takes effect immediately and last for 1000ms
 Since it is very handy in programming that you can execute some steps that will only be executed once before entering a loop of actions, there are multiple ways of doing this:
 
 * Using `this.first` and `this.last` (see example scripts/random_simple.js)
-
-`this.loop = function(t){`
+```
+this.loop = function(t){
   
-  `if(this.first)        // true when entering 'task function'`
-  	  `timeout (1000)    // sets the timeout in milliseconds (1000 ms = 1s)`
-	  `// do something at start`
+  if(this.first)        // true when entering 'task function'
+  	  timeout (1000)    // sets the timeout in milliseconds (1000 ms = 1s)
+	  // do something at start
   
-  `// MAIN LOOP: do something for every frame`
+  // MAIN LOOP: do something for every frame
   
-  `if(this.last)     // true when timeout is reached`
-      `// do something at end`
+  if(this.last)     // true when timeout is reached
+      // do something at end
     
-`}`
+}
+```
+
