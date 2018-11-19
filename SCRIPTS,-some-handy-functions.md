@@ -1,4 +1,4 @@
----
+### MOTOR
 * change the **mode** of a **motor**:
 
 ``` javascript
@@ -22,6 +22,7 @@ dxl.angle( motorIndex, value)
 // value: the desired angle
 ``` 
 ---
+### MIDI
 * listen to **midi** events (see example scripts/midi.js)
 ``` javascript
 // id: 
@@ -37,6 +38,7 @@ this.onMidi = function(id,c,t,d1,d2){
 }
 ``` 
 ---
+### KEY EVENTS
 * listen to **key** event (see example scripts/onkey.js)
 ``` javascript
 this.onKey = function( k ){
@@ -52,6 +54,7 @@ this.onKey = function( k ){
 }
 ``` 
 ---
+### DMX
 * send DMX datas (see example scripts/dmx.js)
 ``` javascript
 dmx.setRGB(2,255,0,255)
@@ -64,7 +67,8 @@ dmx.open()
 dmx.close()
 ``` 
 ---
-* send OSC messages (see example scripts/osc.js) => move to another page
+### OSC
+* send OSC messages (see example scripts/osc.js) => move to another page 
 ``` javascript
 osc.send(addr,args);
 ``` 
