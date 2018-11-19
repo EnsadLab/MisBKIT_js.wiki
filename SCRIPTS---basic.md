@@ -47,6 +47,7 @@ this.loop = function(t){
   if(this.last) {          // true when timeout is reached
       // do something at end...
   }
+
 }
 ```
 
