@@ -1,1 +1,1 @@
-Scripts basic help
+[SCRIPTS - basic help](https://github.com/EnsadLab/MisBKIT_js/wiki/SCRIPTS---basic)
