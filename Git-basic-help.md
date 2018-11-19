@@ -6,7 +6,8 @@ Pour avoir un aperçu de l'étât du répertoire. Liste la branche sur laquelle 
 ``` 
 function("coucou"){  
    console.log("s");  
-};```
+};
+```
 
 Pour switcher sur une "branch":
 > git checkout branch_name (ex: git checkout develop-alex)
