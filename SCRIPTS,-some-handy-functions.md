@@ -98,6 +98,8 @@ dmx.close()
 * send OSC messages (see example scripts/osc.js) 
 ``` javascript
 osc.send(addr,args);
+// addr: the OSC address
+// args: an array containing the OSC parameters
 ``` 
 ---
 * receive OSC messages (see example scripts/osc.js) 
