@@ -1,5 +1,5 @@
 ---
-* change the mode of a motor:
+* change the **mode** of a **motor**:
 
 ``` javascript
 dxl.mode(motorIndex,mode);
@@ -7,7 +7,7 @@ dxl.mode(motorIndex,mode);
 // mode: It can be either "joint" or "wheel"
 ``` 
 ---
-* set the **velocity** of a _motor_ (be aware that the wheel mode has to be activated first):
+* set the **velocity** of a **motor** (be aware that the wheel mode has to be activated first):
 
 ``` javascript
 dxl.speed (motorIndex, value)
@@ -15,10 +15,57 @@ dxl.speed (motorIndex, value)
 // value: the desired velocity
 ``` 
 ---
-* set the angle of a motor(be aware that the joint mode has to be activated first):
+* set the **angle** of a **motor** (be aware that the joint mode has to be activated first):
 ``` javascript
 dxl.angle( motorIndex, value)
 // motorIndex: 0-5
 // value: the desired angle
+``` 
+---
+* listen to **midi** events (see example scripts/midi.js)
+``` javascript
+// id: 
+// c: channel
+// t: type of midi message (CC - Control Change, NOTE on/off)
+// d1: data1
+// d2: data2
+this.onMidi = function(id,c,t,d1,d2){ 
+    this.log("Midi:",id,c,t,d1,d2)
+    if( t==3 && d1==1 ){ //CC n° 1
+        dxl.onNormControl( 1,d2/127) //angle or speed depending on mode   
+    }
+}
+``` 
+---
+* listen to **key** event (see example scripts/onkey.js)
+``` javascript
+this.onKey = function( k ){
+  this.log("key:",k)
+  switch(k){
+  case "ArrowUp":
+    // do something...
+  	break;
+  case "s":
+    // do something
+    break;
+  }
+}
+``` 
+---
+* send DMX datas (see example scripts/dmx.js)
+``` javascript
+dmx.setRGB(2,255,0,255)
+dmx.sendFrame()
+``` 
+---
+* open and close DMX (see example scripts/dmx.js)
+``` javascript
+dmx.open()
+dmx.close()
+``` 
+---
+* send OSC messages (see example scripts/osc.js) => move to another page
+``` javascript
+osc.send(addr,args);
 ``` 
 ---
