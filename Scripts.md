@@ -7,3 +7,14 @@ You can directly:
 * use every javascript syntax that you need (to your own risks...)
 
 the most easy way to is to use the setup() and loop() method (see example minimal.js):
+
+```
+// called once when started 
+this.setup = function(){
+}
+
+// called roughly every 50ms 
+this.loop = function( t ){
+    this.log( " duration:",t) //in milliseconds
+}
+```
