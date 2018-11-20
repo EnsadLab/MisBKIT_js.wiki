@@ -27,16 +27,12 @@ print("dxl.mode 0 joint")
 * get the value of a sensor with name "sensorTest"
 ``` javascript
 print("sensor.getValue sensorTest")
+txt = sys.stdin.readline()  // works with python 2.7 and python 3.2
 ``` 
 ---
 * set the value 50 to a sensor with name "sensorTest"
 ``` javascript
 print("sensor.setValue sensorTest 50")
-``` 
----
-* set/get the value of a sensor with name "sensorTest"
-``` javascript
-print("sensor.value sensorTest")
 ``` 
 ---
 ### ANIM
