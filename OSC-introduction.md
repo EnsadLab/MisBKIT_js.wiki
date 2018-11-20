@@ -12,7 +12,7 @@ OSC default output port: 8000
 
 ### OSC format
 
-Structure:
+* Structure:
 ```
 /mbk/manager/function/index_or_name/ value
 ```
