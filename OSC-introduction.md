@@ -17,7 +17,7 @@ Structure:
 /mbk/manager/function/index_or_name/ value
 ```
 
-### Examples
+### MOTOR
 * change the mode of a motor:
 ```
 /mbk/dxl/mode/motorIndex/ value
@@ -30,6 +30,7 @@ Structure:
 ```
 /mbk/dxl/joint/motorIndex/ value
 ```
+### ANIM
 * start an anim
 ```
 /mbk/anim/start/anim_name/ 
