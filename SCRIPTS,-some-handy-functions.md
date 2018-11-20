@@ -50,13 +50,13 @@ var value = sensor.value(sensor_name) // to get the value
 ### MIDI
 * listen to **midi** events (see example scripts/midi.js)
 ``` javascript
-// id: 
+// port: port name, for example "nanoKONTROL2 SLIDER/KNOB"
 // c: channel
 // t: type of midi message (CC - Control Change, NOTE on/off)
 // d1: data1
 // d2: data2
-this.onMidi = function(id,c,t,d1,d2){ 
-    this.log("Midi:",id,c,t,d1,d2)
+this.onMidi = function(port,c,t,d1,d2){ 
+    this.log("Midi:",port,c,t,d1,d2)
     if( t==3 && d1==1 ){ //CC n° 1
         dxl.onNormControl( 1,d2/127) //angle or speed depending on mode   
     }
