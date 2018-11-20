@@ -25,8 +25,15 @@ dxl.angle( motorIndex, value)
 * set the **angle/speed** of the **motor** depending on the **mode**
 ``` javascript
 // motorIndex: 0-5
+// value: the angle or speed 
+dxl.control( motorIndex, value)
+``` 
+---
+* set the normalised **angle/speed** of the **motor** depending on the **mode**
+``` javascript
+// motorIndex: 0-5
 // value: the normalised(0.0-1.0) angle or speed 
-dxl.onNormControl( motorIndex, value)
+dxl.normControl( motorIndex, value)
 ``` 
 ---
 ### SENSOR (check with Didier....)
