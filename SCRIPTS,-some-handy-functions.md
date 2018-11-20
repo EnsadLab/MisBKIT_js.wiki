@@ -46,6 +46,11 @@ sensor.setValue(sensor_name, value)
 sensor.value(sensor_name, value) // to set a value
 var value = sensor.value(sensor_name) // to get the value
 ``` 
+* activate/deactivate a sensor
+``` javascript
+sensor.activate(sensor_name)   // to activate a sensor
+sensor.deactivate(sensor_name) // to deactivate a sensor
+``` 
 ---
 ### MIDI
 * listen to **midi** events (see example scripts/midi.js)
