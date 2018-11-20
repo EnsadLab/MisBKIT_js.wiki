@@ -74,6 +74,22 @@ sensor.activate(sensor_name)   // to activate a sensor
 sensor.deactivate(sensor_name) // to deactivate a sensor
 ``` 
 ---
+### ANIM
+* to start an anim from a script
+``` javascript
+anim.start(anim_name)
+``` 
+---
+* to end an anim from a script
+``` javascript
+anim.stop(anim_name)
+``` 
+---
+* to loop an anim from a script
+``` javascript
+anim.loop(anim_name,onoff) // where onoff can be either true or false
+``` 
+---
 ### MIDI
 * listen to **midi** events (see example scripts/midi.js)
 ``` javascript
