@@ -17,7 +17,8 @@ this.setup = function() {
 
 // called roughly every 50ms 
 this.loop = function( t ) {
-    this.log( " duration:",t) // t gives the time since the loop function has been entered (in milliseconds)
+    // t gives the time since the loop function has been entered (in milliseconds)
+    this.log( " duration:",t) 
 }
 ```
 There are three methods that will be used throughout the code that we briefly introduce here:
