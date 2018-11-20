@@ -46,7 +46,7 @@ this.loop = function(t){
   // MAIN LOOP: do something for every frame...
   
   if(this.last) {          // true when timeout is reached
-      // do something at end...
+          // do something at end...
   }
 
 }
@@ -59,7 +59,7 @@ Say you have a function called `task1()`, if you add the strings `_init` and `_e
 
 ``` javascript
 this.task1_init = function(){
-  timeout(5000) // "task1" duration : 5 seconds
+        timeout(5000) // "task1" duration : 5 seconds
 }
 
 this.task1 = function( t ){
