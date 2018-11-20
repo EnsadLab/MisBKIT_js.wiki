@@ -23,6 +23,12 @@ print("dxl.speed 1 50")
 print("dxl.mode 0 joint")
 ``` 
 ---
+### SENSOR
+* ???
+``` javascript
+print("sensor....")
+``` 
+---
 ### ANIM
 * start an anim with name "randomTest"
 ``` javascript
