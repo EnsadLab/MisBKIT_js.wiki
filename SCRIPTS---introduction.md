@@ -4,10 +4,11 @@ You can directly:
 * send or receive osc, midi or dmx messages
 * listen to the midi controller or simply to key events from your laptop
 * get the datas from sensors
-* use every javascript syntax that you need (to your own risks...)
+* use every javascript syntax that you need (at your own risks...)
 
 There are multiple ways to create a sequence of actions.
-the most easy way to is to use the setup() and loop() method (see example minimal.js):
+
+The easiest way is to use the setup() and loop() methods (see example minimal.js):
 
 ``` javascript
 // called once when started 
@@ -21,6 +22,7 @@ this.loop = function( t ) {
     this.log( " duration:",t) 
 }
 ```
+
 There are three methods that will be used throughout the code that we briefly introduce here:
 ``` javascript
 timeout (1000)  // starts a timer that will last for 1000 milliseond - 1second.
@@ -32,7 +34,7 @@ next("functionName", 1000)  // starts the function "functionName" in 1000ms - 1s
 goto("functionName", 1000)  // takes effect immediately and last for 1000ms
 ```
 
-Since it is very handy in programming that you can execute some steps that will only be executed once before entering a loop of actions, there are multiple ways of doing this:
+It is very handy to be able to execute some actions once before and/or after entering a loop of actions. Therefore we provide multiple ways of accomplishing this:
 
 * Using `this.first` and `this.last` (see example scripts/random_simple.js)
 ``` javascript
