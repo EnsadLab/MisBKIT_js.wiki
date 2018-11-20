@@ -73,6 +73,6 @@ this.task1_end = function( t ){
 	next("task2")
 }
 ```
-* more complex examples using the next() function can be found in scripts/random_pause.js and scripts/chaining.js)
-* example using goto() and next() can be found in scripts/sequence.js
+* more complex examples using the `next()` function can be found in scripts/random_pause.js and scripts/chaining.js)
+* example using `goto()` and `next()` can be found in scripts/sequence.js
 
