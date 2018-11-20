@@ -7,6 +7,7 @@ You can find some examples in the `Python` directory of your `MisBKIT` folder.
 In your python script, in order to execute code in the MisBKIT environment, just print out on the console the desired functions that you want to call.
 
 Some examples:
+### MOTOR
 * move the motor with index 0 to the position -90
 ``` javascript
 print("dxl.angle 0 -90")
@@ -20,5 +21,21 @@ print("dxl.speed 1 50")
 * set the mode to joint of the motor with index 0
 ``` javascript
 print("dxl.mode 0 joint")
+``` 
+---
+### ANIM
+* start an anim with name "randomTest"
+``` javascript
+print("anim.start randomTest")
+``` 
+---
+* stop an anim with name "randomTest"
+``` javascript
+print("anim.stop randomTest")
+``` 
+---
+* loop an anim with name "randomTest"
+``` javascript
+print("anim.loop randomTest")
 ``` 
 ---
