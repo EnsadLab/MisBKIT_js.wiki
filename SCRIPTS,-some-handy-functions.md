@@ -36,7 +36,7 @@ dxl.control( motorIndex, value)
 dxl.normControl( motorIndex, value)
 ``` 
 ---
-### SENSOR (check with Didier....)
+### SENSOR
 * get the value of a sensor
 ``` javascript
 var value = sensor.getValue(sensor_name)
@@ -105,7 +105,7 @@ dmx.close()
 ``` 
 ---
 ### OSC
-* To have the full details of the osc messages, go to [LINK]
+* This is up to you what you want to send or receive. If you want to use the default OSC messaging protocol used in the MisBKIT environment, go to [OSC](https://github.com/EnsadLab/MisBKIT_js/wiki/OSC-introduction)
 ---
 * send OSC messages (see example scripts/osc.js) 
 ``` javascript
