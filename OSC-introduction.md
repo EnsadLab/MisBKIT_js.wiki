@@ -43,3 +43,6 @@ OSC default output port: 8000
 ```
 /mbk/anim/loop/anim_name/ 
 ```
+### SENSOR
+In the MisBKIT GUI, you can directly set the adress that you want to use for the sensors, just select OSC as output and change the field on the right. You can then directly listen the value of the sensor at the given adress.
+If you want to set the sensor value from OSC, select the OSC as input in the MisBKIT GUI.
