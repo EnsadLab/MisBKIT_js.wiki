@@ -12,3 +12,13 @@ Some examples:
 print("dxl.angle 0 -90")
 ``` 
 ---
+* set the speed to 50 of the motor with index 1 
+``` javascript
+print("dxl.speed 1 50")
+``` 
+---
+* set the mode to joint of the motor with index 0
+``` javascript
+print("dxl.mode 0 joint")
+``` 
+---
