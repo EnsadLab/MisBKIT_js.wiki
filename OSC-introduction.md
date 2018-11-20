@@ -13,6 +13,32 @@ OSC default output port: 8000
 ### OSC format
 
 Structure:
-/mbk/manager/function
+```
+/mbk/manager/function/index_or_name/ value
+```
 
 ### Examples
+* change the mode of a motor:
+```
+/mbk/dxl/mode/motorIndex/ value
+```
+* set the velocity of a motor (be aware that the wheel mode has to be activated first):
+```
+/mbk/dxl/wheel/motorIndex/ value
+```
+* set the angle of a motor (be aware that the joint mode has to be activated first):
+```
+/mbk/dxl/joint/motorIndex/ value
+```
+* start an anim
+```
+/mbk/anim/start/anim_name/ 
+```
+* stop an anim
+```
+/mbk/anim/stop/anim_name/ 
+```
+* loop an anim
+```
+/mbk/anim/loop/anim_name/ 
+```
