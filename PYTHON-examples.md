@@ -24,9 +24,19 @@ print("dxl.mode 0 joint")
 ``` 
 ---
 ### SENSOR
-* ???
+* get the value of a sensor with name "sensorTest"
 ``` javascript
-print("sensor....")
+print("sensor.getValue sensorTest")
+``` 
+---
+* set the value 50 to a sensor with name "sensorTest"
+``` javascript
+print("sensor.setValue sensorTest 50")
+``` 
+---
+* set/get the value of a sensor with name "sensorTest"
+``` javascript
+print("sensor.value sensorTest")
 ``` 
 ---
 ### ANIM
