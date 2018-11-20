@@ -36,6 +36,21 @@ dxl.control( motorIndex, value)
 dxl.normControl( motorIndex, value)
 ``` 
 ---
+### INTERPOLATION
+* In order to interpolate between two values, you can use the `ramp` function. 
+(for more details, see example scripts/ramp.js)
+``` javascript
+var myRamp = ramp(v0,v1,start_time,duration)
+// v0: value 0
+// v1: value 1
+// start_time: when the interpolation will start
+// duration: the duration time of the interpolation
+``` 
+* In the loop function, you can retrieve the interpolated value with:
+``` javascript
+var v = myRamp.value(t)
+``` 
+---
 ### SENSOR
 * get the value of a sensor
 ``` javascript
