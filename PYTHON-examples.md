@@ -29,11 +29,29 @@ print("dxl.mode 0 joint")
 print("sensor.getValue sensorTest")
 txt = sys.stdin.readline()  // works with python 2.7 and python 3.2
 ``` 
+example:
+``` python
+while True:
+  print("sensor.getValue mySensor")
+  value = sys.stdin.readline()
+  #use or store this value 
+  sleep(0.05)
+```
 ---
 * set the value 50 to a sensor with name "sensorTest"
 ``` javascript
 print("sensor.setValue sensorTest 50")
-``` 
+```
+example sinus:
+``` python
+a = 0
+while True:
+  s = math.sin( a )
+  a += 0.2
+  print("sensor.setValue mySensor "+str(s))  #OK with python 2.7 & python3)
+  sleep(0.05)
+```
+ 
 ---
 ### ANIM
 * start an anim with name "randomTest"
