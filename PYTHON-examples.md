@@ -9,17 +9,17 @@ In your python script, in order to execute code in the MisBKIT environment, just
 Some examples:
 ### MOTOR
 * move the motor with index 0 to the position -90
-``` javascript
+``` python
 print("dxl.angle 0 -90")
 ``` 
 ---
 * set the speed to 50 of the motor with index 0 
-``` javascript
+``` python
 print("dxl.speed 0 50")
 ``` 
 ---
 * set the mode to joint of the motor with index 0. Can be either joint or wheel
-``` javascript
+``` python
 print("dxl.mode 0 joint")
 ``` 
 ---
@@ -34,10 +34,10 @@ while True:
 ```
 ---
 * set the value 50 to a sensor with name "sensorTest"
-``` javascript
+``` python
 print("sensor.setValue sensorTest 50")
 ```
-example sinus:
+* example sinus:
 ``` python
 a = 0
 while True:
@@ -50,17 +50,17 @@ while True:
 ---
 ### ANIM
 * start an anim with name "randomTest"
-``` javascript
+``` python
 print("anim.start randomTest")
 ``` 
 ---
 * stop an anim with name "randomTest"
-``` javascript
+``` python
 print("anim.stop randomTest")
 ``` 
 ---
 * loop an anim with name "randomTest"
-``` javascript
+``` python
 print("anim.loop randomTest")
 ``` 
 ---
