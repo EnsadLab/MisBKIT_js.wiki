@@ -24,7 +24,7 @@ OSC default output port: 8000
 ```
 * set the velocity of a motor (be aware that the wheel mode has to be activated first):
 ```
-/mbk/dxl/wheel/motorIndex/ value
+/mbk/dxl/speed/motorIndex/ value
 ```
 * set the angle of a motor (be aware that the joint mode has to be activated first):
 ```
