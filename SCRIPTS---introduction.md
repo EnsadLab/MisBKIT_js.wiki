@@ -1,4 +1,5 @@
-The **script panel** of MisBKIT allows you to create, load and save scripts and is written in javascript.
+The **script panel** of MisBKIT allows you to create, load and save scripts written in javascript.
+
 You can directly:
 * control the speed and angle positions of the motors
 * send or receive osc, midi or dmx messages
@@ -19,7 +20,7 @@ this.setup = function() {
 // called roughly every 50ms 
 this.loop = function( t ) {
     // t gives the time since the loop function has been entered (in milliseconds)
-    this.log( " duration:",t) 
+    this.log("duration:", t) 
 }
 ```
 
@@ -77,4 +78,3 @@ this.task1_end = function( t ){
 ```
 * more complex examples using the `next()` function can be found in scripts/random_pause.js and scripts/chaining.js)
 * example using `goto()` and `next()` can be found in scripts/sequence.js
-
