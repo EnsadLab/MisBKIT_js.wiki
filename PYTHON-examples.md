@@ -24,12 +24,7 @@ print("dxl.mode 0 joint")
 ``` 
 ---
 ### SENSOR
-* get the value of a sensor with name "sensorTest"
-``` javascript
-print("sensor.getValue sensorTest")
-txt = sys.stdin.readline()  // works with python 2.7 and python 3.2
-``` 
-example:
+* get the value of a sensor with name "mySensor"
 ``` python
 while True:
   print("sensor.getValue mySensor")
@@ -48,7 +43,7 @@ a = 0
 while True:
   s = math.sin( a )
   a += 0.2
-  print("sensor.setValue mySensor "+str(s))  #OK with python 2.7 & python3)
+  print("sensor.setValue sensorTest "+str(s))  #OK with python 2.7 & python3)
   sleep(0.05)
 ```
  
