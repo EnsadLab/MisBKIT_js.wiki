@@ -32,11 +32,5 @@ https://github.com/Luos-Robotics/module_binaries/releases
 
 * And type the following line by replacing module.bin by the filename of the binary file provided by Luos Robotics:
 ```
-
-
-dfu-util -d 0483:df11 -a 0 -s 0x08000000 -D module.bin
-
-1
-2
 dfu-util -d 0483:df11 -a 0 -s 0x08000000 -D module.bin
 ```
