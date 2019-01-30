@@ -14,3 +14,29 @@ waiting to test:
 * wifi low alimentation module
 * ??
 
+If you want to reflash some modules:
+* First install dfu-utils
+-> if you have brew installed on your mac, you can directly install it through the terminal:
+```
+brew install dfu-utils
+```
+otherwise:
+http://dfu-util.sourceforge.net/releases/
+http://dfu-util.sourceforge.net
+
+documentation:
+http://dfu-util.sourceforge.net/dfu-util.1.html 
+
+* Then download the corresponding binary module from Luos
+https://github.com/Luos-Robotics/module_binaries/releases
+
+* And type the following line by replacing module.bin by the filename of the binary file provided by Luos Robotics:
+```
+
+
+dfu-util -d 0483:df11 -a 0 -s 0x08000000 -D module.bin
+
+1
+2
+dfu-util -d 0483:df11 -a 0 -s 0x08000000 -D module.bin
+```
