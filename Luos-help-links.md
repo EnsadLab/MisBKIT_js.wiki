@@ -1,6 +1,11 @@
 **Luos website:**
 https://www.luos-robotics.com/
 
+**Luos forum**
+https://forum.luos.io/
+
+The MisBKit team has a special group, so if you are not included yet, create an account and ask Didier,Cécile or Nicolas to add you to the group.
+
 **Luos modules used so far**
 * dynamixel module
 * distance sensor
