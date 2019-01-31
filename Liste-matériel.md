@@ -2,8 +2,6 @@
 * LX
 * AX
 
-## BATTERIES
-
 ## CABLES LUOS
 * 50 de 20 cm
 * tout petit?
