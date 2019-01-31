@@ -10,3 +10,6 @@ https://forum.luos.io/t/carte-capteurs-mibkit/138
 * tester le capteur lumière
 * IMU, regarder quelles valeurs sont le plus utile pour le misbkit.
 * câbles... une cinquantaine de câble de 20cm. A-t-on des plus long? Et des plus courts?
+* Trier moteurs AX-12.. vérifier ceux qui marchent, être sûr que les IDs > 30 fonctionnent bien avec Luos. C'est probablement deux heures de boulot. Qui s'en occupe?
+* Utiliser une autre interface tangible pour le contrôle des deux moteurs? Pour le workshop enfant..
+Voir topic sur le forum: https://forum.luos.io/t/console-du-misbkit/152
