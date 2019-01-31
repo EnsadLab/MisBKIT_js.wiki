@@ -1,16 +1,24 @@
 ## Moteurs
-* LX
-* AX
+* 10x moteurs LX
+* ?? AX - à contrôler dans la valise et checker ceux qui sont grillés et etc.. 
 
 ## CABLES LUOS
-* 50 de 20 cm
+* 50x de 20 cm
 * tout petit?
-* plus long?
+* plus long? Sans doute moins utile.. c'est probablement plus utile d'avoir des longs cables moteurs plutôt.
 
-## CABLES moteurs
-* ??
+## CABLES moteurs LX
+* 3 packs de 5 câbles de 19cm
+* est-ce qu'on en a commandé des plus long aussi?
 
-## Batteries
+## CABLES moteurs AX
+* des petits et des moyens on doit encore en avoir plein
+* des plus long??
+
+## CABLES capteurs
+* commandé 20
+
+## Batteries, chargeurs, low-voltage alarm
 
 ## modules luos
 
@@ -19,7 +27,8 @@
 * module GPIO
 * module capteurs misbkit
 * module alimentation
-* module dynamixel
+* module dynamixel AX
+* 5 module dynamixel LX
 
 ## Capteurs Luos
 
