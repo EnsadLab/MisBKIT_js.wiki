@@ -1,3 +1,5 @@
+### Liens
+
 **Luos website:**
 https://www.luos-robotics.com/
 
@@ -5,6 +7,8 @@ https://www.luos-robotics.com/
 https://forum.luos.io/
 
 The MisBKit team has a special group, so if you are not included yet, create an account and ask Didier,Cécile or Nicolas to add you to the group.
+
+### Les modules de Luos
 
 **Luos modules used so far**
 * dynamixel module
@@ -19,7 +23,8 @@ waiting to test:
 * wifi low alimentation module
 * ??
 
-If you want to reflash some modules:
+###Reflasher les modules
+
 * First install dfu-utils
 -> if you have brew installed on your mac, you can directly install it through the terminal:
 ```
