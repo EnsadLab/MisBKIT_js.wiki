@@ -11,7 +11,7 @@ The MisBKit team has a special group, so if you are not included yet, create an 
 ## Les modules de Luos
 
 **Luos modules used so far**
-* dynamixel module
+* dynamixel AX module
 * distance sensor
 * usb module
 * power module
@@ -21,6 +21,7 @@ The MisBKit team has a special group, so if you are not included yet, create an 
 waiting to test:
 * MisBKit sensors module (that will be plug onto the GPIO module)
 * wifi low alimentation module
+* dynamixel LX module
 * ??
 
 ## Reflasher les modules
