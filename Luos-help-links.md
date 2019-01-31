@@ -37,7 +37,7 @@ http://dfu-util.sourceforge.net
 documentation:
 http://dfu-util.sourceforge.net/dfu-util.1.html 
 
-* Then download the corresponding binary module from Luos
+* Then download the corresponding binary module from Luos. (pour les modules dynamixels, la version V1 est pour les AX et la version V2 est pour les LX)
 https://github.com/Luos-Robotics/module_binaries/releases
 
 * And type the following line by replacing module.bin by the filename of the binary file provided by Luos Robotics:
