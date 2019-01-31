@@ -3,6 +3,7 @@
 * être sûr que ce qui fonctionnait déjà fonctionne encore... animations, capteurs et etc...
 * repenser GUI.. enlever certaines choses, simplifier 2-3 trucs. A voir avec Filipe vendredi et on décide de de qu'on fait ou pas.
 * tester le wifi dès qu'on aura la carte
+* tester les LX dès qu'on aura le module Luos LX et les moteurs LX
 * boîtier: Raphaëlle s'en occupe et voit ça avec Nicolas. Ca serait bien de lister tous les modules qu'on va utiliser pour sûr. 
 * capteurs misbkit: voir qu'est-ce qu'on a et ce qu'on veut utiliser en plus des capteurs Luos. Qui s'occupe de les préparer? Souder les connectiques à trois fiches pour les intégrerer à la carte capteur Misbkit fabriqué par Luos. Plus, si j'ai bien compris, il faudra aussi qu'on soude les connectiques de la carte. Tout est indiqué ici:
 https://forum.luos.io/t/carte-capteurs-mibkit/138
