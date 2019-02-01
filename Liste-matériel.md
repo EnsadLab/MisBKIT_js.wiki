@@ -45,3 +45,6 @@
 * 3 capteurs.... les spectrasymbol beige.. ressemblent à des capteurs de flexion. Faut tester. Didier pense que c'est peut-être des capteurs de pression.
 
 Est-ce qu'on les utilise pour le workshop de mi-mars? Si oui, qui s'occupe de les préparer?
+
+Cécile a pris: usb gate, module alim, module dynamixel AX, light sensor, distance sensor. GPIO
+5 petits cables luos à 10cm puis 1 cable à 20cm
