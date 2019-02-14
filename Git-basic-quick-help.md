@@ -50,13 +50,17 @@ Merge your branch with another one:
 
 > add, commit, pull, push on your branch (git pull origin develop, git push origin develop "for example")
 
-> git checkout develop-cec (go to the other branch you want to merge)
+go to the other branch you want to merge
+> git checkout develop-cec 
 
-> git pull origin develop-cec (fetch the changes that have been done in that branch)
+fetch the changes that have been done in that branch
+> git pull origin develop-cec 
 
-> go back to your branch: git checkout develop
+go back to your branch
+> git checkout develop
 
-> merge with the other branch: git merge develop-cec
+merge with the other branch
+> git merge develop-cec
 
 > don't forget to push again the changes: add,commit, pull, push on your branch (git pull origin develop, git push origin develop "for example")
 
