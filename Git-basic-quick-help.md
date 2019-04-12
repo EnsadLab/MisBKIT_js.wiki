@@ -29,7 +29,7 @@ OU lorsqu'on est sur une branch
 ## branches
 
 Pour créer une nouvelle "branch":
-> git checkout -d branch_name
+> git checkout -b branch_name
 
 Pour "pusher" notre nouvelle "branch":
 > git push origin branch_name
